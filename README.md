@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/kaylash-11/DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/kaylash-11/DSA/tree/master/0443-string-compression) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/kaylash-11/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/kaylash-11/DSA/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## String
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kaylash-11/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kaylash-11/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/kaylash-11/DSA/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/kaylash-11/DSA/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Hash Table
 |  |
 | ------- |
