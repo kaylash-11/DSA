@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/kaylash-11/DSA/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/kaylash-11/DSA/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/kaylash-11/DSA/tree/master/0143-reorder-list) |
+| [0189-rotate-array](https://github.com/kaylash-11/DSA/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/kaylash-11/DSA/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/kaylash-11/DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/kaylash-11/DSA/tree/master/0345-reverse-vowels-of-a-string) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/kaylash-11/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kaylash-11/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/kaylash-11/DSA/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/kaylash-11/DSA/tree/master/0189-rotate-array) |
 | [0219-contains-duplicate-ii](https://github.com/kaylash-11/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/kaylash-11/DSA/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/kaylash-11/DSA/tree/master/0485-max-consecutive-ones) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/kaylash-11/DSA/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/kaylash-11/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/kaylash-11/DSA/tree/master/0268-missing-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kaylash-11/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Binary Search
