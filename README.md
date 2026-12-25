@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/kaylash-11/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/kaylash-11/DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/kaylash-11/DSA/tree/master/0443-string-compression) |
+| [1089-duplicate-zeros](https://github.com/kaylash-11/DSA/tree/master/1089-duplicate-zeros) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/kaylash-11/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/kaylash-11/DSA/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## String
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/kaylash-11/DSA/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/kaylash-11/DSA/tree/master/0682-baseball-game) |
 | [0904-fruit-into-baskets](https://github.com/kaylash-11/DSA/tree/master/0904-fruit-into-baskets) |
+| [1089-duplicate-zeros](https://github.com/kaylash-11/DSA/tree/master/1089-duplicate-zeros) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kaylash-11/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kaylash-11/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/kaylash-11/DSA/tree/master/1944-number-of-visible-people-in-a-queue) |
