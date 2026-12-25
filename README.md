@@ -213,4 +213,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0867-transpose-matrix](https://github.com/kaylash-11/DSA/tree/master/0867-transpose-matrix) |
 | [2643-row-with-maximum-ones](https://github.com/kaylash-11/DSA/tree/master/2643-row-with-maximum-ones) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/kaylash-11/DSA/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
