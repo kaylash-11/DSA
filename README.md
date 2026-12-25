@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kaylash-11/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kaylash-11/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/kaylash-11/DSA/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [2643-row-with-maximum-ones](https://github.com/kaylash-11/DSA/tree/master/2643-row-with-maximum-ones) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/kaylash-11/DSA/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Hash Table
 |  |
@@ -205,4 +206,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/kaylash-11/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/kaylash-11/DSA/tree/master/0232-implement-queue-using-stacks) |
+## Matrix
+|  |
+| ------- |
+| [2643-row-with-maximum-ones](https://github.com/kaylash-11/DSA/tree/master/2643-row-with-maximum-ones) |
 <!---LeetCode Topics End-->
