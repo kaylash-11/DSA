@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/kaylash-11/DSA/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/kaylash-11/DSA/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/kaylash-11/DSA/tree/master/0682-baseball-game) |
+| [0867-transpose-matrix](https://github.com/kaylash-11/DSA/tree/master/0867-transpose-matrix) |
 | [0904-fruit-into-baskets](https://github.com/kaylash-11/DSA/tree/master/0904-fruit-into-baskets) |
 | [1089-duplicate-zeros](https://github.com/kaylash-11/DSA/tree/master/1089-duplicate-zeros) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/kaylash-11/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/kaylash-11/DSA/tree/master/0682-baseball-game) |
+| [0867-transpose-matrix](https://github.com/kaylash-11/DSA/tree/master/0867-transpose-matrix) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kaylash-11/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Monotonic Stack
 |  |
@@ -209,5 +211,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/kaylash-11/DSA/tree/master/0867-transpose-matrix) |
 | [2643-row-with-maximum-ones](https://github.com/kaylash-11/DSA/tree/master/2643-row-with-maximum-ones) |
 <!---LeetCode Topics End-->
