@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/kaylash-11/DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kaylash-11/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/kaylash-11/DSA/tree/master/0027-remove-element) |
+| [0048-rotate-image](https://github.com/kaylash-11/DSA/tree/master/0048-rotate-image) |
 | [0075-sort-colors](https://github.com/kaylash-11/DSA/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/kaylash-11/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kaylash-11/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/kaylash-11/DSA/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/kaylash-11/DSA/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/kaylash-11/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/kaylash-11/DSA/tree/master/0268-missing-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kaylash-11/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/kaylash-11/DSA/tree/master/0048-rotate-image) |
 | [0867-transpose-matrix](https://github.com/kaylash-11/DSA/tree/master/0867-transpose-matrix) |
 | [2643-row-with-maximum-ones](https://github.com/kaylash-11/DSA/tree/master/2643-row-with-maximum-ones) |
 ## Database
