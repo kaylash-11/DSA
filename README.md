@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/kaylash-11/DSA/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/kaylash-11/DSA/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/kaylash-11/DSA/tree/master/0205-isomorphic-strings) |
+| [0290-word-pattern](https://github.com/kaylash-11/DSA/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/kaylash-11/DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/kaylash-11/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/kaylash-11/DSA/tree/master/0392-is-subsequence) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/kaylash-11/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/kaylash-11/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/kaylash-11/DSA/tree/master/0268-missing-number) |
+| [0290-word-pattern](https://github.com/kaylash-11/DSA/tree/master/0290-word-pattern) |
 | [0904-fruit-into-baskets](https://github.com/kaylash-11/DSA/tree/master/0904-fruit-into-baskets) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/kaylash-11/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Divide and Conquer
